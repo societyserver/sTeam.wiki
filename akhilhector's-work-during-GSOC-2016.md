@@ -136,25 +136,25 @@ Ultimately the aim of this project is give user more feasibility for the user to
 
 ### Screen shots
 Below are the screen shots of the user interface : 
-![1](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc1.png?raw=true)
+![1](https://drive.google.com/open?id=0B53G9Pnf4VE1TXFVa01BUEtROFk)
 
-![2](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc2.png?raw=true)
+![2](https://drive.google.com/open?id=0B53G9Pnf4VE1MnZ2TDhXeTZwWTQ)
 
-![3](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc3.png?raw=true)
+![3](https://drive.google.com/open?id=0B53G9Pnf4VE1eDBMX0E4SHpTaFk)
 
-![4](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc4.png?raw=true)
+![4](https://drive.google.com/open?id=0B53G9Pnf4VE1NnRJbnJqamVxZFU)
 
-![5](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc5.png?raw=true)
+![5](https://drive.google.com/open?id=0B53G9Pnf4VE1SWFjVXVXYzJxZlk)
 
-![6](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc6.png?raw=true)
+![6](https://drive.google.com/open?id=0B53G9Pnf4VE1RVpzREd6Y0ozTmM)
 
-![7](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc7.png?raw=true)
+![7](https://drive.google.com/open?id=0B53G9Pnf4VE1dVdLRkVNZ25lOW8)
 
-![8](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc8.png?raw=true)
+![8](https://drive.google.com/open?id=0B53G9Pnf4VE1eEFhdmtyazUtc3M)
 
-![9](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc9.png?raw=true)
+![9](https://drive.google.com/open?id=0B53G9Pnf4VE1c3NYMTd0REczcFk)
 
-![10](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc10.png?raw=true)
+![10](https://drive.google.com/open?id=0B53G9Pnf4VE1cHo4THc4cTZGclE)
 
 ### Further to be implemented
 - The Groups must be accessible as click able items so that the user can enter into the groups.
