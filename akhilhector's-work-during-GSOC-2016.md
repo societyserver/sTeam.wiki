@@ -136,6 +136,25 @@ Ultimately the aim of this project is give user more feasibility for the user to
 
 ### Screen shots
 Below are the screen shots of the user interface : 
+![1](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc1.png?raw=true)
+
+![2](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc2.png?raw=true)
+
+![3](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc3.png?raw=true)
+
+![4](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc4.png?raw=true)
+
+![5](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc5.png?raw=true)
+
+![6](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc6.png?raw=true)
+
+![7](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc7.png?raw=true)
+
+![8](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc8.png?raw=true)
+
+![9](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc9.png?raw=true)
+
+![10](https://github.com/AkhilHector/www.akhilhector.com/blob/master/blog/gsocimg/gsoc10.png?raw=true)
 
 ### Further to be implemented
 - The Groups must be accessible as click able items so that the user can enter into the groups.
