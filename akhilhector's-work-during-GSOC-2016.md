@@ -110,6 +110,9 @@ Below are the list of commits made to the master branch of the repository [sTeam
 | [3ddf6e4](https://github.com/AkhilHector/sTeam-web-UI/commit/3ddf6e430a6f58c1b2f0666d3f514958a190b003) | Work from AkhilHector before GSOC 2016 |
 
 ### Blogs
+- [Writing mime-type handlers in Angular](http://blog.fossasia.org/writing-mime-type-handlers-in-angular/)
+- [Managing multiple states with ui.router](http://blog.fossasia.org/managing-multiple-states-with-ui-router/)
+- [Nested views and templates in Angular](http://blog.fossasia.org/nested-views-and-templates-in-angular-gsoc-2016-fossasia/)
 - [Integrating `textAngular` to Angular applications](http://blog.fossasia.org/author/akhil-pandey/)
 - [Developing a pdf viewer in AngularJs](http://blog.fossasia.org/developing-a-pdf-viewer-in-angularjs/)
 - [Unit testing angular applications with `jasmine`](http://blog.fossasia.org/unit-testing-angular-applications-with-jasmine/)
