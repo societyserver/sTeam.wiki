@@ -4,7 +4,7 @@
 * scriptable access-control filters (hook into the event system to enforce custom access rules)
 * webchat
 * various demo clients
-* GraphQL api
+* GraphQL API
 
 
 # GSOC 2016
