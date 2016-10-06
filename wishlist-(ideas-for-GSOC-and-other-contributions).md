@@ -1,3 +1,14 @@
+# Wishlist
+* etherpad/google docs like collaboration on documents and code.
+* versioning of attributes
+* scriptable access-control filters (hook into the event system to enforce custom access rules)
+* webchat
+* various demo clients
+* GraphQL api
+
+
+# GSOC 2016
+
 - [X] Generate docker image
   - https://registry.hub.docker.com/u/dolftax/steam/
 
