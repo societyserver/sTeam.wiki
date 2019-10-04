@@ -19,7 +19,7 @@ Note:
     "email":"xx@yy.com",
     "password":"temp",
     "password2":"temp",
-    "group":"techgrind"
+    "group":"sTeam"
 }
 ````
 
