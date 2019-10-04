@@ -1,6 +1,6 @@
-> Base URL: http://hostname
+> Base URL: http://hostname/scripts/rest.pike?request= 
 
-> Resource URI: /REST/
+> Resource URI: /REST/  (not implemented yet. in a future version this should be accessible as https://hostname/REST/ )
 
 Note:
 - Each user has a workroom at /home/{{user.name}}/ and each group has a workarea at /home/{{group.name}}/
@@ -10,12 +10,13 @@ Note:
 
 - Method: POST
 
-- URL Params: register
+- URL Params: register (/scripts/rest.pike?request=register | /REST/register)
 
 - Request payload
 
 ````
 {
+    "username":"a_name",
     "email":"xx@yy.com",
     "password":"temp",
     "password2":"temp",
