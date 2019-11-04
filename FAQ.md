@@ -9,17 +9,15 @@ The main focus of sTeam is on techniques for distributed knowledge management an
 
 sTeam has been developed at the [University of Paderborn](http://www.hni.uni-paderborn.de/koi/) in Germany, lead by [Prof. Dr. rer. nat. Thorsten Hampel. (Obituary)](http://www.hni.uni-paderborn.de/koi/mitarbeiter/ehemalige/112491379002360/)
 
-### What are the requirements to run a steam server?
- The development of steam has started on solaris, but moved to linux and is now usually run on linux systems. Our recommendation is to run it on Debian (steam is also part of the distribution) or Redhat. It might still also work on solaris, but we have not tried it for a long time (feel free to participate and try it on solaris - we are curious about the results). Apart from that, we succeeded in running steam on macosx.
+### What are the requirements to run a sTeam server?
+ The development of sTeam has started on solaris, but moved to linux and is now usually run on linux systems. Our recommendation is to run it on Debian or RHEL/CentOS. Apart from that, we succeeded in running sTeam on macosx.
 
 There are no specific requirements for the processor speed: as fast as possible of course. Unfortunately, the server is not that scalable to different CPU. Therefore, a large number of CPUs does not increase speed very much and does only run the different services and our mysql (possible other databases might work here, but are not tested yet - we have a quite generic SQL interface) backend would run on a different processor (it is also possible to use mysql on a different machine).
 
-The main memory of the machine should be at least 512k for small applications. Apart from that, it depends on the use of the steam server. We recommend 1 gig minimum main memory or more.
+The main memory of the machine should be at least 512k for small applications. Apart from that, it depends on the use of the sTeam server. We recommend 1 gig minimum main memory or more.
 
-Steam needs a new linux kernel (2.6 and above).
-
-### How many users does steam support?
- There are currently steam servers with quite a lot of active users (a few thousand). The number of concurrent users is unknown and can't really be determined. It depends on the usage of the steam server, which serves as a collaborative backend for different applications. For example, there is the whiteboard, which could produce quite a lof of traffic and high load on the server (a lof of people in the same room at the same time could slow down the server).
+### How many users does sTeam support?
+ There are currently sTeam servers with quite a lot of active users (a few thousand). The number of concurrent users is unknown and can't really be determined. It depends on the usage of the sTeam server, which serves as a collaborative backend for different applications. For example, there is the whiteboard, which could produce quite a lof of traffic and high load on the server (a lof of people in the same room at the same time could slow down the server).
 
 ### What are the projects related to sTeam developement?  
 #### PHPsTeam  
@@ -62,13 +60,13 @@ In Linux the important pathes are as follows:
 
 `/etc` - contains important configuration data.
 
-`/etc/init.d` - start scripts for the servers services (e.g. steam, mysql and much more..).
+`/etc/init.d` - start scripts for the servers services (e.g. sTeam, mysql and much more..).
 
-`/usr/local/lib/steam`  - the installation directory of the steam server.
+`/usr/local/lib/steam`  - the installation directory of the sTeam server.
 
-`/var/lib/mysql/steam` - the steam database used by the mysql daemon.  
+`/var/lib/mysql/steam` - the sTeam database used by the mysql daemon.  
 
-`/usr/local/lib/steam/temp` - the steam execution directory to provide sandboxed environment.
+`/usr/local/lib/steam/temp` - the sTeam execution directory to provide sandboxed environment.
 
 ### Which programming language is used for sTeam and what are the prerequisites before one can start contributing to sTeam project?  
   sTeam is written in Pike, a programming language similar to Java and python. Pike is not hard to learn so you will have no trouble writing Pike code within a few days. sTeam runs only on Linux and to work on this project you need to be familiar with GNU/Linux and the Linux commandline. you should also be familiar with git and vim or emacs
@@ -98,19 +96,19 @@ Some of the features are:
  Refer our wiki page for [sTeam server architecture](https://github.com/societyserver/sTeam/wiki/sTeam-Server-Architecture) 
 
 ### How to configure the sTeam server?
- A steam server can be configured through the web interface or using the steam config file. After installation only the config file is directly available to the admin. Especially, the database connection and some basic ports are defined in the steam config file.
+ A sTeam server can be configured through the web interface or using the sTeam config file. After installation only the config file is directly available to the admin. Especially, the database connection and some basic ports are defined in the sTeam config file.
 
 - **Configuration Directory**
 
-The steam configuration directory is usually /etc/steam, but can be configured to point to any directory. The server start script uses --config-dir=directory as an option to modify this directory.
+The sTeam configuration directory is usually /etc/steam, but can be configured to point to any directory. The server start script uses --config-dir=directory as an option to modify this directory.
 
 - **config File**
 
-The sTeam Server configuration file can be found in the steam config directory. This directory is usually located in /etc/steam. The file itself is called "steam.cfg".
+The sTeam Server configuration file can be found in the sTeam config directory. This directory is usually located in /etc/steam. The file itself is called "steam.cfg".
 
 - **Certificate**
 
-A certificate can be generated by the create_cert.pike tool that is part of the server distribution. The server reads a cert file located in the steam configuration directory.
+A certificate can be generated by the create_cert.pike tool that is part of the server distribution. The server reads a cert file located in the sTeam configuration directory.
 
 ### How to start and stop the sTeam server?
 Firstly navigate to the sTeam's directory
