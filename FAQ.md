@@ -38,7 +38,7 @@ Steam needs a new linux kernel (2.6 and above).
 
 ### Is sTeam distro specific?  
   sTeam supports disto's like CentOs 6+ and Ubuntu 12+.
-> Note : sTeam doesn't support Windows. It is a Linux specific program.
+> Note : the sTeam server doesn't run on Windows (it might run with WSL though). Clients may run on any OS
 
 ### What are the dependency constraints?  
   The dependency constraints are rigid. During the installation procedure make a note that all the dependencies are resolved.
